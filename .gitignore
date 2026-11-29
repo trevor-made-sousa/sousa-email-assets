@@ -1,0 +1,14 @@
+# --- github-publish (2026-11-29) ---
+.DS_Store
+node_modules/
+dist/
+build/
+tmp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.staticrypt.json
+.impeccable/
+.agents/
